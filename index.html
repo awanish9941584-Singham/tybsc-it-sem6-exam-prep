@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var saved = localStorage.getItem('tybsc_it_sem6_theme_v1');
+        if (saved === 'light' || saved === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').setAttribute('content', saved);
+        }
+      } catch (e) {}
+    </script>
+    <title>TYBSc IT Sem VI Exam Prep Hub (2026–27) | MU / GSCC NEP 2020</title>
+    <meta
+      name="description"
+      content="Complete mobile-first and A4-print-ready Exam Preparation Website for TYBSc IT Semester VI (AY 2026–27) covering 6 Theory Subjects and 4 Practical Subjects under NEP 2020 (University of Mumbai / Ghanshyamdas Saraf College Autonomous)."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
